@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="100%" height="100%" fill="#f7f4ef"/>
+<rect x="24" y="24" width="1152" height="712" rx="28" fill="#fffdf8" stroke="#e7dfd2"/>
+<text x="64" y="88" font-size="34" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1f2937">Product risk by negative share</text>
+<text x="64" y="122" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#6b7280">Products with at least 300 reviews, sorted by negative share</text>
+<text x="342" y="207.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">кредит наличными</text>
+<rect x="360" y="180.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="180.0" width="642.9" height="40" rx="12" fill="#c43725"/>
+<text x="1016.9" y="206.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">90.4% negative, 492 reviews</text>
+<text x="342" y="265.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">мобайл</text>
+<rect x="360" y="238.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="238.0" width="635.8" height="40" rx="12" fill="#c53926"/>
+<text x="1009.8" y="264.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">89.5% negative, 778 reviews</text>
+<text x="342" y="323.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">Не определено</text>
+<rect x="360" y="296.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="296.0" width="604.9" height="40" rx="12" fill="#c8402b"/>
+<text x="978.9" y="322.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">85.1% negative, 698 reviews</text>
+<text x="342" y="381.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">не определено</text>
+<rect x="360" y="354.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="354.0" width="524.2" height="40" rx="12" fill="#d15437"/>
+<text x="898.2" y="380.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">73.8% negative, 3 410 reviews</text>
+<text x="342" y="439.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">кредитная карта</text>
+<rect x="360" y="412.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="412.0" width="519.1" height="40" rx="12" fill="#d15637"/>
+<text x="893.1" y="438.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">73.0% negative, 3 064 reviews</text>
+<text x="342" y="497.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">автокредит в салонах</text>
+<rect x="360" y="470.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="470.0" width="518.2" height="40" rx="12" fill="#d15638"/>
+<text x="892.2" y="496.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">72.9% negative, 513 reviews</text>
+<text x="342" y="555.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">автокредит наличными</text>
+<rect x="360" y="528.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="528.0" width="510.9" height="40" rx="12" fill="#d25839"/>
+<text x="884.9" y="554.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">71.9% negative, 320 reviews</text>
+<text x="342" y="613.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">дебетовая карта</text>
+<rect x="360" y="586.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="586.0" width="390.3" height="40" rx="12" fill="#df754b"/>
+<text x="764.3" y="612.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">54.9% negative, 18 637 reviews</text>
+<text x="342" y="671.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">каско</text>
+<rect x="360" y="644.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="644.0" width="257.3" height="40" rx="12" fill="#ee965f"/>
+<text x="631.3" y="670.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">36.2% negative, 1 500 reviews</text>
+<text x="342" y="729.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">брокерский счет</text>
+<rect x="360" y="702.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="702.0" width="148.4" height="40" rx="12" fill="#f9b16f"/>
+<text x="522.4" y="728.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">20.9% negative, 4 027 reviews</text>
+<text x="342" y="787.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">иис</text>
+<rect x="360" y="760.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="760.0" width="136.7" height="40" rx="12" fill="#fab471"/>
+<text x="510.7" y="786.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">19.2% negative, 338 reviews</text>
+<text x="342" y="845.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">осаго</text>
+<rect x="360" y="818.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="818.0" width="113.3" height="40" rx="12" fill="#fdba74"/>
+<text x="487.3" y="844.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">15.9% negative, 3 074 reviews</text>
+</svg>

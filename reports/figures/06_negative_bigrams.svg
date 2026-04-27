@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="100%" height="100%" fill="#f7f4ef"/>
+<rect x="24" y="24" width="1152" height="712" rx="28" fill="#fffdf8" stroke="#e7dfd2"/>
+<text x="64" y="88" font-size="34" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1f2937">Most frequent bigrams in negative reviews</text>
+<text x="64" y="122" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#6b7280">Tokenized on Russian text after removing generic and brand-related stopwords</text>
+<text x="342" y="207.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">денежных средств</text>
+<rect x="360" y="180.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="180.0" width="642.9" height="40" rx="12" fill="#c43725"/>
+<text x="1016.9" y="206.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">1 038 mentions</text>
+<text x="342" y="265.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">сих пор</text>
+<rect x="360" y="238.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="238.0" width="546.9" height="40" rx="12" fill="#d6603e"/>
+<text x="920.9" y="264.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">883 mentions</text>
+<text x="342" y="323.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">денежные средства</text>
+<rect x="360" y="296.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="296.0" width="533.9" height="40" rx="12" fill="#d86641"/>
+<text x="907.9" y="322.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">862 mentions</text>
+<text x="342" y="381.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">кредитную карту</text>
+<rect x="360" y="354.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="354.0" width="462.0" height="40" rx="12" fill="#e68554"/>
+<text x="836.0" y="380.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">746 mentions</text>
+<text x="342" y="439.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">мои деньги</text>
+<rect x="360" y="412.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="412.0" width="419.9" height="40" rx="12" fill="#ee975f"/>
+<text x="793.9" y="438.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">678 mentions</text>
+<text x="342" y="497.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">горячую линию</text>
+<rect x="360" y="470.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="470.0" width="414.9" height="40" rx="12" fill="#ef9960"/>
+<text x="788.9" y="496.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">670 mentions</text>
+<text x="342" y="555.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">личный кабинет</text>
+<rect x="360" y="528.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="528.0" width="405.0" height="40" rx="12" fill="#f19d63"/>
+<text x="779.0" y="554.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">654 mentions</text>
+<text x="342" y="613.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">дебетовую карту</text>
+<rect x="360" y="586.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="586.0" width="387.7" height="40" rx="12" fill="#f4a567"/>
+<text x="761.7" y="612.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">626 mentions</text>
+<text x="342" y="671.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">после этого</text>
+<rect x="360" y="644.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="644.0" width="385.2" height="40" rx="12" fill="#f4a668"/>
+<text x="759.2" y="670.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">622 mentions</text>
+<text x="342" y="729.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">заблокировали карту</text>
+<rect x="360" y="702.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="702.0" width="349.9" height="40" rx="12" fill="#fbb571"/>
+<text x="723.9" y="728.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">565 mentions</text>
+<text x="342" y="787.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">кредитной карте</text>
+<rect x="360" y="760.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="760.0" width="341.9" height="40" rx="12" fill="#fcb973"/>
+<text x="715.9" y="786.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">552 mentions</text>
+<text x="342" y="845.0" text-anchor="end" font-size="18" font-family="Arial, Helvetica, sans-serif" fill="#1f2937">являюсь клиентом</text>
+<rect x="360" y="818.0" width="720" height="40" rx="12" fill="#f2ece2"/>
+<rect x="360" y="818.0" width="338.8" height="40" rx="12" fill="#fdba74"/>
+<text x="712.8" y="844.0" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#374151">547 mentions</text>
+</svg>
